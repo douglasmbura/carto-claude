@@ -1,0 +1,74 @@
+[
+  {
+    "slug": "world-news-one-us",
+    "name": "World News One",
+    "countrySlug": "united-states",
+    "country": "United States",
+    "lat": 39.8,
+    "lng": -98.5,
+    "language": "English",
+    "genre": "News",
+    "streamUrl": "https://example.com/streams/world-news-one.m3u8",
+    "description": "Watch World News One live from the United States."
+  },
+  {
+    "slug": "rtv-roma-it",
+    "name": "RTV Roma",
+    "countrySlug": "italy",
+    "country": "Italy",
+    "lat": 42.8,
+    "lng": 12.6,
+    "language": "Italian",
+    "genre": "General",
+    "streamUrl": "https://example.com/streams/rtv-roma.m3u8",
+    "description": "Watch RTV Roma live from Italy."
+  },
+  {
+    "slug": "tokyo-pulse-jp",
+    "name": "Tokyo Pulse",
+    "countrySlug": "japan",
+    "country": "Japan",
+    "lat": 36.2,
+    "lng": 138.3,
+    "language": "Japanese",
+    "genre": "Entertainment",
+    "streamUrl": "https://example.com/streams/tokyo-pulse.m3u8",
+    "description": "Watch Tokyo Pulse live from Japan."
+  },
+  {
+    "slug": "sao-paulo-fm-tv-br",
+    "name": "Sao Paulo FM-TV",
+    "countrySlug": "brazil",
+    "country": "Brazil",
+    "lat": -10.8,
+    "lng": -52.9,
+    "language": "Portuguese",
+    "genre": "Music",
+    "streamUrl": "https://example.com/streams/sao-paulo-fm-tv.m3u8",
+    "description": "Watch Sao Paulo FM-TV live from Brazil."
+  },
+  {
+    "slug": "lagos-live-ng",
+    "name": "Lagos Live",
+    "countrySlug": "nigeria",
+    "country": "Nigeria",
+    "lat": 9.1,
+    "lng": 8.7,
+    "language": "English",
+    "genre": "General",
+    "streamUrl": "https://example.com/streams/lagos-live.m3u8",
+    "description": "Watch Lagos Live live from Nigeria."
+  },
+  {
+    "slug": "sydney-harbour-tv-au",
+    "name": "Sydney Harbour TV",
+    "countrySlug": "australia",
+    "country": "Australia",
+    "lat": -25.3,
+    "lng": 133.8,
+    "language": "English",
+    "genre": "Sport",
+    "streamUrl": "https://example.com/streams/sydney-harbour-tv.m3u8",
+    "description": "Watch Sydney Harbour TV live from Australia."
+  }
+]
